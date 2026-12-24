@@ -18,7 +18,7 @@ dav-server = { git ="https://github.com/themasch/dav-server-rs.git", branch = "f
 headers = "0.4.0"
 http = "1.0.0"
 http-body = "1.0.0"
-rpassword = { version = "7.3.1", optional = true }
+rpassword = { version = "8.0.0", optional = true }
 secrecy = { version = "0.10.0" }
 serde = { version = "1.0.193", features = ["derive"] }
 sha2 = "0.11.0"
